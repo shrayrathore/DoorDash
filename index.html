@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoorDash - Food Delivery from Local Restaurants</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32">
+                        <path fill="#FF3008" d="M23.8 14.4c-1.2-1.2-3.2-1.2-4.4 0l-3.4 3.4-3.4-3.4c-1.2-1.2-3.2-1.2-4.4 0-1.2 1.2-1.2 3.2 0 4.4l7.8 7.8 7.8-7.8c1.2-1.2 1.2-3.2 0-4.4z"/>
+                    </svg>
+                    <span class="brand-name">DoorDash</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#" class="nav-link">Sign In</a>
+                    <button class="btn-signup">Sign Up</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Every Flavor Welcome</h1>
+                <p class="hero-subtitle">Get your favorite restaurants delivered in under an hour</p>
+                <div class="address-search">
+                    <div class="search-wrapper">
+                        <svg class="location-icon" width="20" height="20" viewBox="0 0 20 20">
+                            <path fill="currentColor" d="M10 2c-2.8 0-5 2.2-5 5 0 3.8 5 11 5 11s5-7.2 5-11c0-2.8-2.2-5-5-5zm0 7c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+                        </svg>
+                        <input type="text" class="address-input" placeholder="Enter delivery address" id="addressInput">
+                    </div>
+                    <button class="btn-find-food">Find Food</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="categories">
+        <div class="container">
+            <div class="category-scroll">
+                <button class="category-btn active">
+                    <span class="category-icon">🍕</span>
+                    <span>Pizza</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🍔</span>
+                    <span>Burgers</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🍣</span>
+                    <span>Sushi</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🌮</span>
+                    <span>Mexican</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🍝</span>
+                    <span>Italian</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🥗</span>
+                    <span>Healthy</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🍜</span>
+                    <span>Asian</span>
+                </button>
+                <button class="category-btn">
+                    <span class="category-icon">🥪</span>
+                    <span>Sandwiches</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Most Popular Near You</h2>
+            <div class="restaurant-grid" id="restaurantGrid">
+                <!-- Restaurants will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banners -->
+    <section class="promo">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <div class="promo-content">
+                        <h3>Become a Dasher</h3>
+                        <p>Earn money on your schedule</p>
+                        <a href="#" class="promo-link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-content">
+                        <h3>Get DashPass</h3>
+                        <p>$0 delivery fees on eligible orders</p>
+                        <a href="#" class="promo-link">Try Free →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cities Section -->
+    <section class="cities">
+        <div class="container">
+            <h2 class="section-title">Cities We Deliver To</h2>
+            <div class="cities-grid">
+                <div class="city-column">
+                    <a href="#" class="city-link">New York</a>
+                    <a href="#" class="city-link">Los Angeles</a>
+                    <a href="#" class="city-link">Chicago</a>
+                    <a href="#" class="city-link">Houston</a>
+                </div>
+                <div class="city-column">
+                    <a href="#" class="city-link">Phoenix</a>
+                    <a href="#" class="city-link">Philadelphia</a>
+                    <a href="#" class="city-link">San Antonio</a>
+                    <a href="#" class="city-link">San Diego</a>
+                </div>
+                <div class="city-column">
+                    <a href="#" class="city-link">Dallas</a>
+                    <a href="#" class="city-link">San Jose</a>
+                    <a href="#" class="city-link">Austin</a>
+                    <a href="#" class="city-link">Jacksonville</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">Top Cuisines Near You</h4>
+                    <a href="#" class="footer-link">Pizza Near Me</a>
+                    <a href="#" class="footer-link">Chinese Food Near Me</a>
+                    <a href="#" class="footer-link">Sushi Near Me</a>
+                    <a href="#" class="footer-link">Thai Food Near Me</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Get to Know Us</h4>
+                    <a href="#" class="footer-link">About Us</a>
+                    <a href="#" class="footer-link">Careers</a>
+                    <a href="#" class="footer-link">Investors</a>
+                    <a href="#" class="footer-link">Company Blog</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Let Us Help You</h4>
+                    <a href="#" class="footer-link">Account Details</a>
+                    <a href="#" class="footer-link">Order History</a>
+                    <a href="#" class="footer-link">Help</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Doing Business</h4>
+                    <a href="#" class="footer-link">Become a Dasher</a>
+                    <a href="#" class="footer-link">Become a Partner Restaurant</a>
+                    <a href="#" class="footer-link">Get DashPass for Business</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DoorDash. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Pricing</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
